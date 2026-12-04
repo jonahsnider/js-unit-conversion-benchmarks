@@ -207,8 +207,8 @@ importers:
         specifier: 1.11.23
         version: 1.11.23
       js-quantities:
-        specifier: 1.8.0
-        version: 1.8.0
+        specifier: 1.9.0
+        version: 1.9.0
       luxon:
         specifier: 3.7.2
         version: 3.7.2
@@ -452,8 +452,8 @@ packages:
   ind2sub@2.0.0:
     resolution: {integrity: sha512-xvb/V5SoBlJ36hYYzn5ZXGEPeGi6qDwFQu/luxa4eEoHYwlZFZChESsPl2cQVPE4kAsBHg5OQ5alEWtyktYXBg==}
 
-  js-quantities@1.8.0:
-    resolution: {integrity: sha512-swDw9RJpXACAWR16vAKoSojAsP6NI7cZjjnjKqhOyZSdybRUdmPr071foD3fejUKSU2JMHz99hflWkRWvfLTpQ==}
+  js-quantities@1.9.0:
+    resolution: {integrity: sha512-PWvDULYEGPASyYeXKUcaimBZeFmI4zswZkHIvB3OQGnWKkbezhIf/Lcd/AX7j/Ir+9SQhfTX5QpGC7kX4tg5TQ==}
 
   luxon@3.7.2:
     resolution: {integrity: sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==}
@@ -608,7 +608,7 @@ snapshots:
 
   ind2sub@2.0.0: {}
 
-  js-quantities@1.8.0: {}
+  js-quantities@1.9.0: {}
 
   luxon@3.7.2: {}
 
