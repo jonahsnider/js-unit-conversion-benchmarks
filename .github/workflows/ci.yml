@@ -34,7 +34,7 @@ jobs:
           permission-contents: write
       - name: Configure Git user
         if: ${{ github.ref == 'refs/heads/main' }}
-        uses: Homebrew/actions/git-user-config@ef0ccf4226288a267744fd91840750a0242756ea # main
+        uses: Homebrew/actions/git-user-config@7cd5f286fe2cc98357930c0e4d294b1e0239d472 # main
         with:
           token: ${{ steps.app-token.outputs.token }}
           username: ${{ steps.app-token.outputs.app-slug }}[bot]
@@ -51,7 +51,7 @@ jobs:
           fi
       - name: Push benchmark results
         if: ${{ steps.commit-benchmark-results.outputs.created == 'true' }}
-        uses: Homebrew/actions/git-try-push@ef0ccf4226288a267744fd91840750a0242756ea # main
+        uses: Homebrew/actions/git-try-push@7cd5f286fe2cc98357930c0e4d294b1e0239d472 # main
         with:
           token: ${{ steps.app-token.outputs.token }}
           branch: main
