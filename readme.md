@@ -6,7 +6,7 @@ Some benchmarks of community-made JavaScript/TypeScript libraries for converting
 
 <!-- beginblock(results) -->
 
-Generated automatically at Thu, 31 Dec 2026 03:21:45 GMT with Node.js v26.15.1 (V8 v14.6.202.34-node.59) on runnervmee2he (Linux-x64 AMD EPYC 7763 64-Core Processor)
+Generated automatically at Fri, 01 Jan 2027 11:16:09 GMT with Node.js v26.15.1 (V8 v14.6.202.34-node.59) on runnervmtxfie (Linux-x64 AMD EPYC 9V74 80-Core Processor)
 
 Each test was called 10,000 times to allow the runtime to warmup.
 Afterward 100,000 trials were performed for each library.
@@ -21,62 +21,62 @@ If you want a different library to be added to the benchmark, make an issue or c
 
 | Library                                                            | Median execution time | 75th percentile execution time | Executions per second |
 | ------------------------------------------------------------------ | --------------------- | ------------------------------ | --------------------- |
-| math (baseline)                                                    | `50`ns (100%)         | `50`ns (100%)                  | `20,000,000`/sec      |
-| [convert-units](https://npmjs.com/package/convert-units) (popular) | `120`ns (240%)        | `130`ns (260%)                 | `8,333,333`/sec       |
-| [convert](https://npmjs.com/package/convert) (fast)                | `160`ns (320%)        | `161`ns (322%)                 | `6,250,000`/sec       |
-| [simple-units](https://npmjs.com/package/simple-units) (fast)      | `170`ns (340%)        | `171`ns (342%)                 | `5,882,353`/sec       |
-| [uom](https://npmjs.com/package/uom) (fast)                        | `200`ns (400%)        | `201`ns (402%)                 | `5,000,000`/sec       |
-| [moment](https://npmjs.com/package/moment) (popular)               | `361`ns (722%)        | `370`ns (740%)                 | `2,770,083`/sec       |
-| [safe-units](https://npmjs.com/package/safe-units) (fast)          | `461`ns (922%)        | `461`ns (922%)                 | `2,169,197`/sec       |
-| [dayjs](https://npmjs.com/package/dayjs) (popular)                 | `530`ns (1,060%)      | `541`ns (1,082%)               | `1,886,792`/sec       |
-| [luxon](https://npmjs.com/package/luxon) (popular)                 | `1,042`ns (2,084%)    | `1,082`ns (2,164%)             | `959,693`/sec         |
-| [js-quantities](https://npmjs.com/package/js-quantities) (popular) | `1,894`ns (3,788%)    | `1,933`ns (3,866%)             | `527,983`/sec         |
+| math (baseline)                                                    | `40`ns (100%)         | `40`ns (100%)                  | `25,000,000`/sec      |
+| [convert-units](https://npmjs.com/package/convert-units) (popular) | `100`ns (250%)        | `110`ns (275%)                 | `10,000,000`/sec      |
+| [simple-units](https://npmjs.com/package/simple-units) (fast)      | `110`ns (275%)        | `120`ns (300%)                 | `9,090,909`/sec       |
+| [convert](https://npmjs.com/package/convert) (fast)                | `130`ns (325%)        | `131`ns (328%)                 | `7,692,308`/sec       |
+| [uom](https://npmjs.com/package/uom) (fast)                        | `180`ns (450%)        | `190`ns (475%)                 | `5,555,556`/sec       |
+| [moment](https://npmjs.com/package/moment) (popular)               | `291`ns (728%)        | `301`ns (753%)                 | `3,436,426`/sec       |
+| [safe-units](https://npmjs.com/package/safe-units) (fast)          | `391`ns (978%)        | `401`ns (1,003%)               | `2,557,545`/sec       |
+| [dayjs](https://npmjs.com/package/dayjs) (popular)                 | `421`ns (1,053%)      | `441`ns (1,103%)               | `2,375,297`/sec       |
+| [luxon](https://npmjs.com/package/luxon) (popular)                 | `841`ns (2,103%)      | `851`ns (2,128%)               | `1,189,061`/sec       |
+| [js-quantities](https://npmjs.com/package/js-quantities) (popular) | `1,423`ns (3,558%)    | `1,462`ns (3,655%)             | `702,741`/sec         |
 
 ### Convert 8192 bytes to the best applicable unit
 
 | Library                                                            | Median execution time | 75th percentile execution time | Executions per second |
 | ------------------------------------------------------------------ | --------------------- | ------------------------------ | --------------------- |
-| [convert](https://npmjs.com/package/convert) (fast)                | `671`ns (100%)        | `781`ns (116%)                 | `1,490,313`/sec       |
-| [convert-units](https://npmjs.com/package/convert-units) (popular) | `1,683`ns (251%)      | `1,883`ns (281%)               | `594,177`/sec         |
-| [byte-size](https://npmjs.com/package/byte-size) (popular)         | `24,399`ns (3,636%)   | `26,207`ns (3,906%)            | `40,985`/sec          |
+| [convert](https://npmjs.com/package/convert) (fast)                | `301`ns (100%)        | `320`ns (106%)                 | `3,322,259`/sec       |
+| [convert-units](https://npmjs.com/package/convert-units) (popular) | `852`ns (283%)        | `912`ns (303%)                 | `1,173,709`/sec       |
+| [byte-size](https://npmjs.com/package/byte-size) (popular)         | `14,895`ns (4,949%)   | `15,175`ns (5,042%)            | `67,137`/sec          |
 
 ### Convert 4 inches to millimeters
 
 | Library                                                            | Median execution time | 75th percentile execution time | Executions per second |
 | ------------------------------------------------------------------ | --------------------- | ------------------------------ | --------------------- |
-| math (baseline)                                                    | `61`ns (100%)         | `70`ns (115%)                  | `16,393,443`/sec      |
-| [convert-units](https://npmjs.com/package/convert-units) (popular) | `121`ns (198%)        | `131`ns (215%)                 | `8,264,463`/sec       |
-| [simple-units](https://npmjs.com/package/simple-units) (fast)      | `140`ns (230%)        | `141`ns (231%)                 | `7,142,857`/sec       |
-| [convert](https://npmjs.com/package/convert) (fast)                | `150`ns (246%)        | `151`ns (248%)                 | `6,666,667`/sec       |
-| [uom](https://npmjs.com/package/uom) (fast)                        | `220`ns (361%)        | `230`ns (377%)                 | `4,545,455`/sec       |
-| [safe-units](https://npmjs.com/package/safe-units) (fast)          | `480`ns (787%)        | `491`ns (805%)                 | `2,083,333`/sec       |
-| [js-quantities](https://npmjs.com/package/js-quantities) (popular) | `2,055`ns (3,369%)    | `2,085`ns (3,418%)             | `486,618`/sec         |
+| math (baseline)                                                    | `60`ns (100%)         | `60`ns (100%)                  | `16,666,667`/sec      |
+| [convert-units](https://npmjs.com/package/convert-units) (popular) | `120`ns (200%)        | `121`ns (202%)                 | `8,333,333`/sec       |
+| [simple-units](https://npmjs.com/package/simple-units) (fast)      | `120`ns (200%)        | `121`ns (202%)                 | `8,333,333`/sec       |
+| [convert](https://npmjs.com/package/convert) (fast)                | `121`ns (202%)        | `130`ns (217%)                 | `8,264,463`/sec       |
+| [uom](https://npmjs.com/package/uom) (fast)                        | `180`ns (300%)        | `181`ns (302%)                 | `5,555,556`/sec       |
+| [safe-units](https://npmjs.com/package/safe-units) (fast)          | `401`ns (668%)        | `411`ns (685%)                 | `2,493,766`/sec       |
+| [js-quantities](https://npmjs.com/package/js-quantities) (popular) | `1,572`ns (2,620%)    | `1,592`ns (2,653%)             | `636,132`/sec         |
 
 ### Convert 2.5 liters to cubic inches
 
 | Library                                                            | Median execution time | 75th percentile execution time | Executions per second |
 | ------------------------------------------------------------------ | --------------------- | ------------------------------ | --------------------- |
-| math (baseline)                                                    | `49`ns (100%)         | `50`ns (102%)                  | `20,408,163`/sec      |
-| [simple-units](https://npmjs.com/package/simple-units) (fast)      | `120`ns (245%)        | `121`ns (247%)                 | `8,333,333`/sec       |
-| [convert](https://npmjs.com/package/convert) (fast)                | `141`ns (288%)        | `151`ns (308%)                 | `7,092,199`/sec       |
-| [convert-units](https://npmjs.com/package/convert-units) (popular) | `160`ns (327%)        | `161`ns (329%)                 | `6,250,000`/sec       |
-| [uom](https://npmjs.com/package/uom) (fast)                        | `481`ns (982%)        | `501`ns (1,022%)               | `2,079,002`/sec       |
-| [safe-units](https://npmjs.com/package/safe-units) (fast)          | `1,112`ns (2,269%)    | `1,132`ns (2,310%)             | `899,281`/sec         |
-| [js-quantities](https://npmjs.com/package/js-quantities) (popular) | `2,825`ns (5,765%)    | `2,875`ns (5,867%)             | `353,982`/sec         |
+| math (baseline)                                                    | `40`ns (100%)         | `40`ns (100%)                  | `25,000,000`/sec      |
+| [simple-units](https://npmjs.com/package/simple-units) (fast)      | `110`ns (275%)        | `110`ns (275%)                 | `9,090,909`/sec       |
+| [convert](https://npmjs.com/package/convert) (fast)                | `120`ns (300%)        | `130`ns (325%)                 | `8,333,333`/sec       |
+| [convert-units](https://npmjs.com/package/convert-units) (popular) | `120`ns (300%)        | `130`ns (325%)                 | `8,333,333`/sec       |
+| [uom](https://npmjs.com/package/uom) (fast)                        | `401`ns (1,003%)      | `411`ns (1,028%)               | `2,493,766`/sec       |
+| [safe-units](https://npmjs.com/package/safe-units) (fast)          | `952`ns (2,380%)      | `961`ns (2,403%)               | `1,050,420`/sec       |
+| [js-quantities](https://npmjs.com/package/js-quantities) (popular) | `2,243`ns (5,608%)    | `2,265`ns (5,663%)             | `445,831`/sec         |
 
 ### Parse "10h" and convert it to milliseconds
 
 | Library                                                   | Median execution time | 75th percentile execution time | Executions per second |
 | --------------------------------------------------------- | --------------------- | ------------------------------ | --------------------- |
-| [ms](https://npmjs.com/package/ms) (popular)              | `201`ns (100%)        | `220`ns (109%)                 | `4,975,124`/sec       |
-| [@lukeed/ms](https://npmjs.com/package/@lukeed/ms) (fast) | `221`ns (110%)        | `231`ns (115%)                 | `4,524,887`/sec       |
-| [convert](https://npmjs.com/package/convert) (fast)       | `311`ns (155%)        | `321`ns (160%)                 | `3,215,434`/sec       |
+| [ms](https://npmjs.com/package/ms) (popular)              | `160`ns (100%)        | `180`ns (113%)                 | `6,250,000`/sec       |
+| [@lukeed/ms](https://npmjs.com/package/@lukeed/ms) (fast) | `190`ns (119%)        | `191`ns (119%)                 | `5,263,158`/sec       |
+| [convert](https://npmjs.com/package/convert) (fast)       | `251`ns (157%)        | `261`ns (163%)                 | `3,984,064`/sec       |
 
 ### Convert 24 hours to minutes, but with `bigint`s
 
 | Library                                             | Median execution time | 75th percentile execution time | Executions per second |
 | --------------------------------------------------- | --------------------- | ------------------------------ | --------------------- |
-| math (baseline)                                     | `50`ns (100%)         | `50`ns (100%)                  | `20,000,000`/sec      |
-| [convert](https://npmjs.com/package/convert) (fast) | `110`ns (220%)        | `200`ns (400%)                 | `9,090,909`/sec       |
+| math (baseline)                                     | `40`ns (100%)         | `40`ns (100%)                  | `25,000,000`/sec      |
+| [convert](https://npmjs.com/package/convert) (fast) | `90`ns (225%)         | `140`ns (350%)                 | `11,111,111`/sec      |
 
 <!-- endblock(results) -->
